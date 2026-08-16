@@ -1,5 +1,5 @@
 # VR_AI
-<div justify-content>
+<div align="center">
 V-RAI is my 7th semester internship project. The project takes input from a VR headset's microphone, synthesizes it with OpenAI Whisper, generates text based on user input using GPT3.5 through the OpenAI API, and finally vocodes it using Tactotron2. This constitutes the backend of the project.
 
 The frontend of the project is in Unity, more specifically you want to use Unity 2022 to compatibility. The Meta Quest 2 is also a requirement as the project was made with that headset in mind. A 3D model of an android is displayed as a 'virtual assistant' to the user.
